@@ -10,3 +10,15 @@ This is for the raspberry pi you have to enable the spi and i2c ports for this c
 1. to compile the code just run "gcc raspberry_pi_capture.c"
 1. to capture an image run "sudo ./a.out"
 1. an file called image.pgm will be created, you can use GIMP to view the image
+
+To connect to the Raspberry pi board P1 is used. The following pins are wired
+* CS -> Pin 24, CE0
+* MOSI -> Pin 19, MOSI
+* MISO -> Pin 21, MISO
+* CLK -> Pin 23, CLK
+* GND -> Pin 25, GND
+* VIN -> Pin 1, 3V3
+* SDA -> Pin 3, SDA
+* SCL -> Pin 5, SCL 
+
+![](http://www.element14.com/community/servlet/JiveServlet/showImage/38-8770-87983/GPIOs.png)
