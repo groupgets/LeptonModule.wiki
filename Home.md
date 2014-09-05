@@ -22,3 +22,6 @@ To connect to the Raspberry pi board P1 is used. The following pins are wired
 * SCL -> Pin 5, SCL 
 
 ![](http://www.element14.com/community/servlet/JiveServlet/showImage/38-8770-87983/GPIOs.png)
+
+
+For more information visit: [http://www.pureengineering.com/projects/lepton](http://www.pureengineering.com/projects/lepton)
