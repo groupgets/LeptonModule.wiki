@@ -1,4 +1,4 @@
-Welcome to the LeptonModule wiki!
+LeptonModule wiki!
 
 
 raspberrypi_capture
