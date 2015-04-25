@@ -26,5 +26,9 @@ To connect to the Raspberry pi board P1 is used. The following pins are wired
 
 For more information visit: [http://www.pureengineering.com/projects/lepton](http://www.pureengineering.com/projects/lepton)
 
+Here is a great set of step by step directions:
+https://medium.com/@groupgetscom/visual-installation-guide-for-pure-lepton-breakout-board-on-raspberry-pi-2b-3b13a3e0e17d
+
 There is a good writeup for using the video example posted up at sparkfun, check it out here https://learn.sparkfun.com/tutorials/flir-lepton-hookup-guide
+
 
