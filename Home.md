@@ -12,7 +12,7 @@ This is for the raspberry pi you have to enable the spi and i2c ports for this c
 1. an file called image.pgm will be created, you can use GIMP to view the image
 
 To connect to the Raspberry pi board P1 is used. The following pins are wired
-* CS -> Pin 24, CE0
+* CS -> Pin 24, CE0  (note other examples use CE1)
 * MOSI -> Pin 19, MOSI
 * MISO -> Pin 21, MISO
 * CLK -> Pin 23, CLK
